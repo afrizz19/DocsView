@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Docs View</string>
+    <string name="tagline">Fast, offline, view-only document reader</string>
+    <string name="open_file">Open file</string>
+    <string name="open_file_hint">Pick any PDF, text, Markdown, code, Office, or EPUB file using Android\'s system picker. No storage permission required.</string>
+    <string name="formats_heading">Format support</string>
+    <string name="recent_heading">Recent files</string>
+    <string name="clear_recent">Clear</string>
+    <string name="remove_recent">Remove from recent</string>
+    <string name="theme_toggle_cd">Switch theme</string>
+    <string name="back">Back</string>
+    <string name="choose_another">Open another file</string>
+    <string name="badge_ready">Ready</string>
+    <string name="error_no_uri">No file was provided.</string>
+    <string name="error_open_failed">Could not open the selected file.</string>
+</resources>

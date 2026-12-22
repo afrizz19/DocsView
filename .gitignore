@@ -1,0 +1,20 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Rust / Cargo build outputs
+rust/target/
+app/src/main/jniLibs/
+app/src/main/kotlin/com/docsview/core/
+
+# IDE
+.idea/
+*.iml
+.kotlin/
+.DS_Store

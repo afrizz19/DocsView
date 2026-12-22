@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = [
+    "docs_core",
+    "uniffi-bindgen",
+]
+
+[profile.release]
+opt-level = "z"
+lto = "fat"
+codegen-units = 1
+strip = "symbols"
+# Keep unwinding enabled so malformed documents can never abort the app if a
+# parser dependency panics; public FFI calls convert panics into DocError.
+panic = "unwind"

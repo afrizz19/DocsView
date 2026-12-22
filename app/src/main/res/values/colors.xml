@@ -1,0 +1,27 @@
+<resources>
+    <color name="bg_canvas">#F7F6F2</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_chip">#ECEAE2</color>
+    <color name="bg_code">#F0EFE9</color>
+    <color name="text_primary">#1C1B18</color>
+    <color name="text_secondary">#5E5A50</color>
+    <color name="text_line_no">#8F8A7E</color>
+    <color name="accent">#1F5F5B</color>
+    <color name="accent_soft">#DCEAE8</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="divider">#E0DDD3</color>
+    <color name="error_text">#9B2C2C</color>
+    <color name="error_bg">#FDECEC</color>
+    <color name="warning_text">#7C4D00</color>
+    <color name="warning_bg">#FDF4DF</color>
+    <color name="pdf_backdrop">#E6E4DC</color>
+
+    <!-- Syntax & Markdown spans (light theme) -->
+    <color name="syn_keyword">#8C2F66</color>
+    <color name="syn_string">#2B6A3E</color>
+    <color name="syn_comment">#7A756A</color>
+    <color name="syn_number">#B25114</color>
+    <color name="syn_type">#1F5A8A</color>
+    <color name="syn_preproc">#6B4E9B</color>
+    <color name="syn_link">#1B5E8A</color>
+</resources>
