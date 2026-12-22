@@ -115,3 +115,7 @@ Prebuilt APKs are attached to the GitHub Release:
 - **Debug-signed release APKs:** Prebuilt APKs on GitHub are currently debug-signed for local sideloading. Configure your own release keystore in Gradle before distributing or publishing.
 - **Complex Office files:** Real-world documents with unusual formatting or embedded objects continue to be validated in daily use.
 - **Corrupt XLS messages:** Corrupt `.xls` files currently expose the underlying `cfb` error string (for example, `Cfb error: Invalid CFB file (...)`).
+
+## License
+
+Licensed under the MIT License. See [LICENSE](LICENSE) for details.
