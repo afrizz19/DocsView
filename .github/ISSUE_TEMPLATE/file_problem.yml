@@ -1,0 +1,36 @@
+name: File problem
+description: A file won't open, looks wrong, or shows a confusing error.
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: format
+    attributes:
+      label: File type
+      options:
+        - PDF
+        - Text, Markdown or code
+        - Spreadsheet (.xlsx, .xlsm, .xls, .ods, .csv, .tsv)
+        - Word document (.docx, .odt, .doc)
+        - Rich text (.rtf)
+        - Presentation (.pptx, .odp, .ppt)
+        - EPUB
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Say what you saw and what you expected. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Sample file
+      description: A small file that shows the problem is the best way to get it fixed. This issue is public, so remove anything private first. If GitHub rejects the file type, put it in a .zip.
+  - type: input
+    id: device
+    attributes:
+      label: Phone and Android version
+      placeholder: Pixel 8, Android 16
